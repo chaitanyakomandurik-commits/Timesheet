@@ -28,10 +28,10 @@ This app runs on your own Google account. All data stays in one Google Sheet tha
 ## 2. Install (about 15 minutes)
 
 **Step 1 – Create the database sheet.**
-Sign in to the Google account that will own the app. If you later get Google Workspace, use that account or a shared one such as `office@singhico.com`. Create a new blank Google Sheet and name it **"Time Tracker – Database"**.
+Sign in to the Google account that will own the app. Create a new blank Google Sheet and name it **"Time Tracker – Database"**.
 
 **Step 2 – Open Apps Script.**
-In the Sheet, go to **Extensions → Apps Script**. Rename the project (top left) to **"Singhi Time Tracker"**.
+In the Sheet, go to **Extensions → Apps Script**. Rename the project (top left) to **"Demo Time Tracker"**.
 
 **Step 3 – Show the manifest.**
 Click ⚙️ **Project Settings** and tick **"Show 'appsscript.json' manifest file in editor"**. Go back to the editor (`< >` icon), open `appsscript.json`, delete its contents, and paste the contents of our `appsscript.json`.
@@ -45,7 +45,7 @@ Click **＋ → HTML** and create `Index`, `Styles`, `App` and `AppAdmin`. Repla
 
 **Step 6 – Save and run setup.**
 Press **Ctrl+S**. In the function drop-down above the code, choose **`setup`** and click **Run**.
-- Google will ask for permission. Click **Review permissions**, choose your account, then **Advanced → Go to Singhi Time Tracker (unsafe)** → **Allow**. The "unverified" warning appears because this is your own private script, not a public app.
+- Google will ask for permission. Click **Review permissions**, choose your account, then **Advanced → Go to Demo Time Tracker (unsafe)** → **Allow**. The "unverified" warning appears because this is your own private script, not a public app.
 - When setup finishes, open **View → Logs** (or the Execution log at the bottom). It shows:
   `User ID: ADMIN  Temporary password: xxxxxxxx`
   **Copy this password now.**
@@ -141,7 +141,7 @@ If you ever re-run `setup`, it only adds what's missing and never deletes data.
 | "The system is busy" | Many people saved at the same moment. Try again after a few seconds. |
 | Emails not arriving | Check Masters & Settings → Email, the user's email address, and **Triggers** (⏰ icon in Apps Script) for the three jobs. Run `installTriggers` to recreate them. |
 | Downloads blocked on a phone | Use the CSV button, or download from a desktop browser. |
-| Receipts | Saved in your Drive folder "Singhi & Co & Affiliates – Time Tracker Files / OPE / <Project ID>". The links open for the owner's Google account. Share that folder with partners who need to view bills. |
+| Receipts | Saved in your Drive folder "Demo – Time Tracker Files / OPE / <Project ID>". The links open for the owner's Google account. Share that folder with partners who need to view bills. |
 
 **Security notes:**
 - Passwords are stored only as salted, stretched SHA-256 hashes.
