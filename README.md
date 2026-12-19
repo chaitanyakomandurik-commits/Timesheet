@@ -1,4 +1,4 @@
-# Singhi & Co & Affiliates – Office Management & Time Tracker
+# Demo – Office Management & Time Tracker
 ### Deployment guide (Google Apps Script + Google Sheets)
 
 This app runs on your own Google account. All data stays in one Google Sheet that you own, and staff open it through a web link using their own user ID and password. Staff don't need Google accounts.
