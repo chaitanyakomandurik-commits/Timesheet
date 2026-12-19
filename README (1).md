@@ -191,3 +191,13 @@ If you ever re-run `setup`, it only adds what's missing and never deletes data.
   - WhatsApp reminders
   - UDIN tracking per audit report
   - Two-factor login for partners
+  - ## Screenshots
+
+### Home Page
+![Home]Screenshot 2026-12-19 174410.png)
+
+### Timesheet Entry
+![Dashboard](Screenshot 2026-12-19 174515.png)
+
+### Dashboard
+![Dashboard](Screenshot 2026-12-19 174612.png)
